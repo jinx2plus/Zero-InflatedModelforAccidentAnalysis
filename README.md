@@ -1,4 +1,19 @@
 # Traffic Accident Risk Modeling (Zero-Inflated Approach)
+
+[한국어](#korean) · [English](#english)
+
+<a id="korean"></a>
+## 프로젝트 소개
+
+사고가 없는 지점이 많은 교통 데이터에서 사고 건수와 위험도를 분석하는 통계 모델링 프로젝트입니다. 영과잉 계수 모형을 사용해 사고 빈도를 추정하고 위험 지역을 살펴봅니다.
+
+<a id="english"></a>
+## Project Overview
+
+A statistical modeling project for traffic crash counts and risk in datasets with many zero-crash locations. It uses zero-inflated count models to estimate crash frequency and examine high-risk areas.
+
+---
+
 # 교통사고 위험도 모델링 (Zero-Inflated 모델 기반)
 
 Applied statistical modeling for real-world traffic accident analysis using Zero-Inflated count models.
